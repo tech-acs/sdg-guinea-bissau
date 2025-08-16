@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Harmonized Survey on Household Living Conditions,SL_TLF_MANF,624,ISIC4_C,PT,2025-02-27T00:00:00,2022,4.42
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Harmonized Survey on Household Living Conditions,SL_TLF_MANF,624,ISIC4_C,PT,2025-02-27T00:00:00,2022,5.55
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Harmonized Survey on Household Living Conditions,SL_TLF_MANF,624,ISIC4_C,PT,2025-02-27T00:00:00,2022,5.08

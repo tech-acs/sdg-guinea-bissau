@@ -1,0 +1,75 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.05107
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06219
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.07285
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.08561
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.08012
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.05883
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.04837
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.04544
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06264
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06236
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.11837
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.16043
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.21918
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.31045
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01064
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00901
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01193
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.06108
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.05539
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02513
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07077
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07495
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.12423
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00114
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00666
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.09264
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.08888
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.1431
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.1852
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00042
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0003
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0006
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00078
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00114
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,624,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00102
+2010,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,800.0
+2011,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1000.0
+2012,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1203.0
+2013,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1452.0
+2014,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1395.0
+2015,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1051.0
+2016,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,886.0
+2017,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,853.0
+2018,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1204.0
+2019,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,1227.0
+2020,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,2383.0
+2021,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,3303.0
+2022,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,4615.0
+2023,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,None,NUMBER,2025-03-24T00:00:00,2023,Débitos > 128 e ≤ 256Kbps = 629  > 256 kbps=224   (Fixed wireless- Operator Orange only,6685.0
+2015,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,190.0
+2016,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,165.0
+2017,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,224.0
+2018,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,1174.0
+2019,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,1090.0
+2020,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,506.0
+2021,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,1457.0
+2022,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,1578.0
+2023,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Débitos > 256Kbps (Fixed wimax )- Operator Orange only,2675.0
+2015,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2018,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,22.0
+2019,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,131.0
+2020,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,1865.0
+2021,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,1830.0
+2022,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,3013.0
+2023,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,3988.0
+2015,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2018,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,8.0
+2019,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,6.0
+2020,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,12.0
+2021,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,16.0
+2022,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,24.0
+2023,A,0,Autoridade Reguladora Nacional das TIC,IT_NET_BBNDN,624,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,22.0

@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Guinea-Bissau 2018-2019 Multiple Indicator Cluster Survey,SH_FPL_MTMM,624,F,Y15T49,PT,2025-03-12T00:00:00,2018-2019,64.9
+2014,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Guinea-Bissau 2018-2019 Multiple Indicator Cluster Survey,SH_FPL_MTMM,624,F,Y15T49,PT,2025-03-12T00:00:00,2018-2019,55.7
+2018,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Guinea-Bissau 2018-2019 Multiple Indicator Cluster Survey,SH_FPL_MTMM,624,F,Y15T49,PT,2025-03-12T00:00:00,2018-2019,60.0
